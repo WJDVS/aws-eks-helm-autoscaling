@@ -22,7 +22,6 @@ aws-eks-helm-autoscaling/
 ├── eksctl/cluster-config.yaml # EKS cluster configuration
 ├── helm/wordpress/            # Helm chart for WordPress and MySQL
 ├── k8s/                       # StorageClass, HPA, Secret, test app, and ALB Ingress manifests
-├── scripts/                   # Lab helper and verification scripts
 └── README.md                  # Step-by-step engineering log and architecture guide
 ```
 
@@ -45,7 +44,7 @@ aws-eks-helm-autoscaling/
 
 - Configured a WSL2 Ubuntu development environment on Windows 11.
 - Initialized Git version control with strict `.gitignore` security filters.
-- Established a standardized project directory structure (`eksctl/`, `helm/`, `k8s/`, `scripts/`, `docs/`).
+- Established a standardized project directory structure (`eksctl/`, `helm/`, `k8s/`, `docs/`).
 
 **Project Folder Structure (VS Code):**
 
