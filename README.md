@@ -6,6 +6,8 @@ WordPress on Amazon EKS, deployed with Helm and autoscaled with a Horizontal Pod
 
 **Tools:** eksctl · kubectl · Helm · AWS (EKS, EC2, ELB, EBS, ACM) · GitHub
 
+**Languages:** YAML (Kubernetes manifests, Helm chart, eksctl config) · Go templating (Helm) · Bash (CLI commands) · Markdown (documentation)
+
 ## Architecture
 
 ![Project Architecture](docs/screenshots/architecture.png)
